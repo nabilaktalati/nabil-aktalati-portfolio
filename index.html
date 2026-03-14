@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nabil Aktalati</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+    <div class="top-bar">
+
+        <div class="logo">NabilAktalati</div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#about">Ben kimim</a>
+            <a href="#education">Eğitim</a>
+            <a href="#interests">İlgi Alanlarım</a>
+        </div>
+
+    </div>
+
+
+    <section class="hero">
+
+        <img src="my foto.jpg" class="profile-photo" alt="Profil Foto">
+
+        <h1>Nabil Aktalati</h1>
+
+        <h3>Bilgisayar Programcılığı Öğrencisi</h3>
+
+        <p class="intro">
+            Ben Nabil Aktalati. Bilgisayar programcılığı okuyorum ve
+            web geliştirme alanında kendimi geliştiriyorum.
+        </p>
+
+        <div class="social">
+            <a href="https://www.instagram.com/nabil.aktalati/">Instagram</a>
+            <a href="https://github.com/nabilaktalati">GitHub</a>
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </div>
+
+    </section>
+
+
+
+    <section id="about" class="about">
+
+        <h2>Ben Kimim?</h2>
+
+        <div class="about-main">
+            <strong>Bilgisayar Mühendisliği</strong><br>
+            Flutter<br>
+            İskenderun Teknik Üniversitesi
+        </div>
+
+        <p class="about-text">
+            Bilgisayar mühendisliği alanında eğitim almaktayım.
+            Veri yapıları ve temel yazılım prensipleri üzerine bilgi sahibiyim.
+        </p>
+
+    </section>
+
+
+
+    <section id="education" class="education">
+
+        <h2>Eğitim</h2>
+
+        <div class="edu-item">
+            <h3>İskenderun Teknik Üniversitesi</h3>
+            <p>Bilgisayar Programcılığı</p>
+            <span>2023 - Devam Ediyor</span>
+        </div>
+
+        <div class="edu-item">
+            <h3>Flutter Eğitimi</h3>
+            <p>Mobil Uygulama Geliştirme</p>
+            <span>Temel Seviye</span>
+        </div>
+
+        <div class="edu-item">
+            <h3>Narlıca Şehit Mustafa Tecimen Anadolu İmam Hatip Lisesi</h3>
+            <p>Lise Eğitimi</p>
+            <span>Mezuniyet: 2022</span>
+        </div>
+
+    </section>
+
+
+
+    <section id="interests" class="cards-section">
+
+        <h2>Kitaplarım ve Hobilerim</h2>
+
+        <div class="filter-buttons">
+
+            <button onclick="filterCategory('all')">Hepsi</button>
+            <button onclick="filterCategory('ROMAN')">Kitaplar</button>
+            <button onclick="filterCategory('hobi')">Hobiler</button>
+            <button onclick="filterCategory('Eğitim')">Eğitim</button>
+
+        </div>
+
+        <div id="cardContainer" class="cards"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
