@@ -5,7 +5,7 @@ const items = [
         category: "ROMAN",
         year: 2024,
         rating: 9,
-        image: "images/sicil.jpg"
+        image: "sicil.jpg"
     },
 
     {
@@ -13,7 +13,7 @@ const items = [
         category: "ROMAN",
         year: 2023,
         rating: 8,
-        image: "images/azar.jpg"
+        image: "azar.jpg"
     },
 
     {
@@ -21,7 +21,7 @@ const items = [
         category: "hobi",
         year: 2024,
         rating: 8,
-        image: "images/gym.jpg"
+        image: "gym.jpg"
     },
 
     {
@@ -29,7 +29,7 @@ const items = [
         category: "hobi",
         year: 2022,
         rating: 7,
-        image: "images/kitab.jpg"
+        image: "kitab.jpg"
     },
 
     {
@@ -37,7 +37,7 @@ const items = [
         category: "Eğitim",
         year: 2023,
         rating: 9,
-        image: "images/flutter.jpg"
+        image: "flutter.jpg"
     },
 
     {
@@ -45,7 +45,7 @@ const items = [
         category: "Eğitim",
         year: 2023,
         rating: 8,
-        image: "images/web.jpg"
+        image: "web.jpg"
     }
 
 ];
